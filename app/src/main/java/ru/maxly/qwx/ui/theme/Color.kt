@@ -11,4 +11,5 @@ val PurpleGrey40 = Color(0xFF625b71)
 val Pink40 = Color(0xFF7D5260)
 
 val mainBlue = Color(0xBF2617BE)
+val CloneBlue = Color(0xBF175ABE)
 val redClose = Color(0xBFBE1730)
